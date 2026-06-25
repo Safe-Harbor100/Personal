@@ -97,13 +97,13 @@
             },
             rw: {
                 title: "Ntirenganya Janvier",
-                nav_about: "Ibyerekeye",
+                nav_about: "Kuri njye",
                 nav_skills: "Ubumenyi",
-                nav_projects: "Porogaramu",
+                nav_projects: "imishinga",
                 nav_education: "Amashuri",
                 nav_contact: "Twandikire",
                 about_title: "Ibyerekeye",
-                about_text: "Ndi umushingwamanzi w'ikoranabuhanga ry'umwuga w'urukundo ku ikoranabuhanga ry'urubuga. Ndashaka kubaka urubuga rw'ikoranabuhanga rw'umwuga n'imishinga. Nanjye nkora ibintu kuri YouTube kugira ngo nshakire ubumenyi bw'ikoranabuhanga.",
+                about_text: "Ndi umushingwamanzi w'ikoranabuhanga ry'umwuga w'urukundo ku ikoranabuhanga ry'urubuga. Ndashaka",
                 youtube_text: "Umuyoboro wa YouTube: ",
                 github_btn: "GitHub: J-Gold-1st",
                 skills_title: "Ubumenyi",
@@ -232,7 +232,7 @@
             if (lower.includes('pray') || lower.includes('prayer') || lower.includes('like to pray')) return "He loves and values somebody who likes to pray. Prayer is important to him 🙏";
             if (lower.includes('live') || lower.includes('address') || lower.includes('home') || lower.includes('location')) return "Janvier lives in Rwanda, Kigali city, Gasabo district, Ndera sector, Rudashya cell, in Gasogi – near Kigali Infants Academy and Kigali ITS.";
             if (lower.includes('church')) return "His church is Gasogi SDA Church (or sometimes Kanombe SDA).";
-              if (lower.includes('Who is janvier'.toLocaleLowerCase())) return "Janvier is the one who developed this AI, he studies in level 3 SoD at ESSA Nyarugunga , he is very intelligent, he likes someone who is strong in his religion so as he try to do what his religion teaches. Janvier's most favorite meal is Cassava leaves together with Fried beans, Rice and Pasta 🍲.  He lives in Rwanda, Kigali city, Gasabo district, Ndera sector, Rudashya cell, in Gasogi – near Kigali Infants Academy and Kigali ITS.   Are you satisfied😊";
+            if (lower.includes('Who is janvier'.toLocaleLowerCase())) return "Janvier is the one who developed this AI, he studies in level 3 SoD at ESSA Nyarugunga , he is very intelligent, he likes someone who is strong in his religion so as he try to do what his religion teaches. Janvier's most favorite meal is Cassava leaves together with Fried beans, Rice and Pasta 🍲.  He lives in Rwanda, Kigali city, Gasabo district, Ndera sector, Rudashya cell, in Gasogi – near Kigali Infants Academy and Kigali ITS.   Are you satisfied😊";
             if (lower.includes('youtube') || lower.includes('channel')) return 'YouTube: <a href="https://www.youtube.com/@goldsounds-ur1" target="_blank">Gold Sounds</a>';
             if (lower.includes('skill') || lower.includes('skills')) return "Skills: Website Development 70%, JavaScript 40%, CSS 50%, Python 8%, Vue.js & PHP 12%.";
             if (lower.includes('project') || lower.includes('projects')) return translations[lang].projects_text;
@@ -252,9 +252,9 @@
                     const topic = data.RelatedTopics[0];
                     return `${topic.Text} <br><a href="${topic.FirstURL}" target="_blank">Learn more</a>`;
                 }
-                return "I found some info, but couldn't extract a clear summary. Try a more specific question!";
+                return "I found info, but couldn't extract a clear summary. Try a more specific question!";
             } catch (err) {
-                return "Sorry, web search failed right now. Ask me something about Janvier instead 😅";
+                return "Sorry, web search failed right now for internet reason. Ask me something about Janvier instead 😅";
             }
         }
 
